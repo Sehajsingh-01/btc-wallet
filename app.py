@@ -480,6 +480,9 @@ with st.sidebar:
             )
             st.rerun()
 
+    st.divider()
+    st.caption("Developed by **Prachi Tomar**")
+
     if st.button("↻ Refresh Live Data", use_container_width=True):
         st.cache_data.clear()
         st.rerun()
@@ -555,7 +558,7 @@ st.markdown(
             <div class="bv-logo">₿</div>
             <div>
                 <p class="bv-title">BitVault Wallet</p>
-                <p class="bv-subtitle">BIP-39 / BIP-84 HD Wallet · Live Blockchain Explorer · Cryptographic TX Signer</p>
+                <p class="bv-subtitle">By Prachi Tomar · BIP-39 / BIP-84 HD Wallet · Live Blockchain Explorer &amp; TX Signer</p>
             </div>
         </div>
         <div class="bv-badges">

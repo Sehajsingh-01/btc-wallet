@@ -1,5 +1,7 @@
 # BitVault — Modern Bitcoin HD Wallet (Streamlit)
 
+**Developed by Prachi Tomar**
+
 A clean, modular Python Bitcoin HD Wallet and live blockchain explorer built with **Streamlit** and **bitcoinlib**. Upgraded from an initial Kivy desktop prototype into a responsive, cloud-ready web application.
 
 ## Features
