@@ -1,0 +1,8 @@
+streamlit>=1.39.0
+bitcoinlib>=0.7.0
+requests>=2.31.0
+qrcode[pil]>=7.4.2
+pillow>=10.0.0
+pandas>=2.1.0
+altair>=5.0.0
+pytest>=8.0.0
