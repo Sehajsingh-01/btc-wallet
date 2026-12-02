@@ -106,6 +106,10 @@ div[data-testid="stMetricValue"] {
     font-size: 1.35rem !important;
 }
 
+[data-testid="stToolbar"] {
+    display: none !important;
+}
+
 .bv-header {
     display: flex;
     flex-wrap: wrap;
