@@ -106,7 +106,8 @@ div[data-testid="stMetricValue"] {
     font-size: 1.35rem !important;
 }
 
-[data-testid="stToolbar"] {
+[data-testid="stToolbarActions"],
+[data-testid="stMainMenu"] {
     display: none !important;
 }
 
